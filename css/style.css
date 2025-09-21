@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    background: white;
+    height: 70px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+}
+
+.menu a {
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 20px;
+    font-family: cursive;
+    margin: 0 10px;
+    color: #fc508c
+}
+
+.menu button {
+    width: 142px;
+    height: 38px;
+    background: #e9366f;
+    border: none;
+    color: white;
+    font-size: 19px;
+    font-weight: bold;
+    border-radius: 18px
+}
+
+.banner {
+    /*background: rgb(100, 100, 100);*/
+    /*background: rgba(213, 147, 147, 0.5);*/
+    /*background: linear-gradient(to right red, black);*/
+    background: url(https://www.foodpanda.com/wp-content/uploads/2023/02/about-foodpanda-1920x539.jpeg);
+    color: white;
+    width: 100%;
+    height: 550px;
+    background-position: center;
+    background-size: cover;
+}
+.banner h2{
+    text-align: center;
+    font-size: 60px;
+    font-family: cursive;
+    background: #fc508c;
+    margin: auto;
+    width: 30%;
+    
+    position: relative;
+    top: 200px;
+
+}
+.news{
+    background:#fc508c;
+    width: 100%;
+    height: 50px;
+    color: white;
+
+
+}
+.news marquee{
+    font-size: 23px;
+    line-height: 50px;
+    
+}
+.about{
+    padding: 140px 200px;
+    text-align: center;
+}
+.about h2{
+    font-size: 25px;
+    letter-spacing: 1px;
+    word-spacing: 2px;
+    margin-bottom: 6px;
+
+}
+.about p{
+    line-height: 29px;
+    letter-spacing: 1px;
+    word-spacing: 2px;
+    margin-bottom: 6px;
+}
+.about button{
+     width: 150px;
+    height: 40px;
+    background: #e9366f;
+    border: none;
+    color: white;
+    font-size: 19px;
+    font-weight: bold;
+    border-radius: 18px
+}

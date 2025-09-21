@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+@keyframes float {
+  0%   { transform: translateY(0); }
+  50%  { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+.image-container img {
+  transition: transform 0.3s ease;
+}
+
+.image-container img:hover {
+  animation: float 0.6s ease-in-out;
+}
+</style>
+
+</head>
+<body>
+    <div class="image-container">
+  <img src="https://bestschool.net.in//images/top_schools_of_Chennai.png
+" width="300">
+</div>
+    
+</body>
+</html>
+
+

@@ -1,0 +1,248 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    background: rgb(255, 255, 255);
+    width: 100%;
+    height: 65px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 100px;
+    position: fixed;
+    top: 0;
+    z-index: 1;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #ff2b85;
+    font-size: 20px;
+    text-transform: capitalize;
+    padding: 0 10px;
+    font-weight: bold;
+}
+.menu a:hover{
+    background: yellow;
+}
+.banner{
+    background: url(https://www.foodpanda.com/wp-content/uploads/2025/07/about-foodpanda.webp);
+    width: 100%;
+    height: 700px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+   
+}
+.banner h2{
+    text-align: center;
+    font-size: 80px;
+    background: yellow;
+    margin: auto;
+    width: 44%;
+    position: relative;
+    top: 40%;
+}
+.news{
+    background: #ff2b85;
+    width: 100%;
+    height: 50px;
+    color: white;
+}
+
+.news marquee{
+    font-size: 20px;
+    line-height: 50px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.about{
+    background: rgb(255, 208, 208);
+    padding: 140px 150px;
+    text-align: center;
+}
+
+.about h2{
+    font-size: 24px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    word-spacing: 1px;
+    margin-bottom: 10px;
+    font-family: cursive;
+
+}
+
+.about  p{
+    line-height: 28px;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.about button{
+    width: 128px;
+    height: 36px;
+    background: #ff2b85;
+    border: none;
+    color: white;
+    font-size: 15px;
+    border-radius: 8px;
+    box-shadow: 3px 3px 3px bisque;
+
+}
+
+.about button:hover{
+    background: linear-gradient(to right, green, orange);
+}
+
+.press{
+    background: linear-gradient(rgba(0,0,0,0.8)),url(https://www.foodpanda.com/wp-content/uploads/2025/07/about-foodpanda.webp);
+    padding: 140px 150px;
+    text-align: center;
+    color: white;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.press h2{
+    font-size: 24px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    word-spacing: 1px;
+    margin-bottom: 10px;
+    font-family: cursive;
+
+}
+
+.press  p{
+    line-height: 28px;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.press button{
+    width: 128px;
+    height: 36px;
+    background: #ff2b85;
+    border: none;
+    color: white;
+    font-size: 15px;
+    border-radius: 8px;
+    box-shadow: 3px 3px 3px bisque;
+
+}
+
+.press button:hover{
+    background: linear-gradient(to right, green, orange);
+}
+
+.Team{
+    background: linear-gradient(rgba(0,0,0,0.8)),url(https://www.foodpanda.com/wp-content/uploads/2025/07/about-foodpanda.webp);
+    padding: 140px 150px;
+    text-align: center;
+    color: white;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.Team h2{
+    font-size: 24px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    word-spacing: 1px;
+    margin-bottom: 10px;
+    font-family: cursive;
+
+}
+
+.Team  p{
+    line-height: 28px;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.Team button{
+    width: 128px;
+    height: 36px;
+    background: #ff2b85;
+    border: none;
+    color: white;
+    font-size: 15px;
+    border-radius: 8px;
+    box-shadow: 3px 3px 3px bisque;
+
+}
+
+.Team button:hover{
+    background: linear-gradient(to right, green, orange);
+}
+
+.contact{
+    background: #ff2b85;
+    padding: 140px 150px;
+    text-align: center;
+    color: white;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.contact h2{
+    font-size: 24px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    word-spacing: 1px;
+    margin-bottom: 10px;
+    font-family: cursive;
+
+}
+
+.contact p{
+    line-height: 28px;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.contact button{
+    width: 128px;
+    height: 36px;
+    background: black;
+    border: none;
+    color: white;
+    font-size: 15px;
+    border-radius: 8px;
+    box-shadow: 3px 3px 3px bisque;
+
+}
+
+.contact button:hover{
+    background: linear-gradient(to right, green, orange);
+}
+
+footer{
+    background: black;
+    color: white;
+    width: 100%;
+    height: 300px;
+}
+footer .box img{
+    
+    width: 250px;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+footer .box1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 150px;
+}
+footer .box2{
+    text-align: center;
+    padding-top: 20px;
+}
